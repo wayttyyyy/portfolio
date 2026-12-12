@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Портфоліо студента 3 курсу, який вивчає аналіз даних.">
+  <title>Дмитро Голдинський, портфоліо</title>
+  <script>
+    try {
+      var t = localStorage.getItem("theme");
+      if (!t && window.matchMedia("(prefers-color-scheme: dark)").matches) t = "dark";
+      if (t) document.documentElement.setAttribute("data-theme", t);
+    } catch (e) {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="logo" href="#home">Д. Голдинський</a>
+
+    <nav aria-label="Основна навігація">
+      <ul>
+        <li><a href="#about">Про мене</a></li>
+        <li><a href="#experience">Досвід</a></li>
+        <li><a href="#skills">Навички</a></li>
+        <li><a href="#project">Проєкт</a></li>
+        <li><a href="#hobbies">Хобі</a></li>
+        <li><a href="#contact">Зв'язок</a></li>
+      </ul>
+    </nav>
+
+    <form class="search" role="search" id="search-form">
+      <label for="search-input">Пошук</label>
+      <input type="search" id="search-input" name="q" placeholder="Наприклад: SQL" autocomplete="off">
+    </form>
+
+    <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false">Темна тема</button>
+  </header>
+
+  <p class="search-status" id="search-status" role="status" hidden></p>
+
+  <main>
+
+    <p class="no-results" id="no-results" hidden>Нічого не знайдено. Спробуйте інше слово.</p>
+
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-text">
+        <p class="greeting" id="greeting" data-text="З Новим роком! Бажаю чистих даних, швидких запитів і жодної помилки в продакшені.">З Новим роком! Бажаю чистих даних, швидких запитів і жодної помилки в продакшені.</p>
+        <h1 id="hero-title">Дмитро Голдинський</h1>
+        <p class="role">Студент 3 курсу, хочу працювати з даними</p>
+        <p class="hero-links">
+          <a class="btn" href="#contact">Написати мені</a>
+          <a class="btn btn-ghost" href="https://github.com/wayttyyyy" target="_blank" rel="noopener">Мій GitHub</a>
+        </p>
+      </div>
+
+      <figure class="avatar">
+        <img src="images/avatar.jpg" alt="Фото Дмитра Голдинського" width="320" height="384">
+        <figcaption>Дмитро Голдинський</figcaption>
+      </figure>
+    </section>
+
+    <section id="about" aria-labelledby="about-title">
+      <h2 id="about-title">Про мене</h2>
+      <p data-search>Мене звати Дмитро, мені 19. Вчуся на третьому курсі факультету інформаційних технологій КНУ імені Тараса Шевченка за спеціальністю «Інженерія програмного забезпечення».</p>
+      <p data-search>Найбільше мені подобається працювати з даними: збирати їх, чистити, шукати закономірності й пояснювати результат цифрами та графіками. Хочу стати аналітиком даних, а потім, можливо, дата-інженером.</p>
+      <p data-search>Зараз ще вчу <strong>HTML</strong>, <strong>CSS</strong> і <strong>JavaScript</strong>. Ця сторінка зроблена в межах дисципліни «Розробник фронтенду програмних систем».</p>
+    </section>
+
+    <section id="experience" aria-labelledby="experience-title">
+      <h2 id="experience-title">Досвід</h2>
+
+      <ul class="timeline">
+        <li data-search>
+          <time datetime="2026-04">квітень 2026</time>
+          <div>
+            <h3>Аналіз відкритого датасету</h3>
+            <p>Почистив дані на Python (pandas), знайшов пропуски й аномалії, побудував графіки та написав короткі висновки.</p>
+          </div>
+        </li>
+        <li data-search>
+          <time datetime="2025-12">грудень 2025</time>
+          <div>
+            <h3>База даних і SQL-запити</h3>
+            <p>Спроєктував невелику реляційну базу, написав запити з JOIN та групуванням для звітів.</p>
+          </div>
+        </li>
+        <li data-search>
+          <time datetime="2024-06">червень 2024 – вересень 2025</time>
+          <div>
+            <h3>Самостійний проєкт з аналітики бонусних програм онлайн-сервісів</h3>
+            <p>Вивчав умови промоакцій, рахував математичне очікування (EV) кожної пропозиції й оцінював ризики. Вів кілька облікових записів та докладний облік операцій у таблицях. Навчився працювати з цифрами акуратно й дотримуватися правил, які задані умовами.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="skills" aria-labelledby="skills-title">
+      <h2 id="skills-title">Навички та вміння</h2>
+
+      <div class="skills-layout">
+        <div class="table-wrap">
+          <table>
+            <caption>Технічні навички</caption>
+            <thead>
+              <tr>
+                <th scope="col">Технологія</th>
+                <th scope="col">Рівень</th>
+                <th scope="col">Де використовував</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-search><th scope="row">Python</th><td>Середній</td><td>Скрипти, автоматизація, аналіз даних</td></tr>
+              <tr data-search><th scope="row">SQL</th><td>Середній</td><td>Запити, JOIN, агрегація</td></tr>
+              <tr data-search><th scope="row">pandas, NumPy</th><td>Базовий</td><td>Очищення та аналіз датасетів</td></tr>
+              <tr data-search><th scope="row">Excel, Google Sheets</th><td>Впевнений</td><td>Зведені таблиці, формули, облік</td></tr>
+              <tr data-search><th scope="row">Power BI</th><td>Початковий</td><td>Дашборди</td></tr>
+              <tr data-search><th scope="row">HTML, CSS, JavaScript</th><td>Базовий</td><td>Цей сайт</td></tr>
+              <tr data-search><th scope="row">Git, GitHub</th><td>Базовий</td><td>Навчальні проєкти</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <aside class="soft-skills" aria-labelledby="soft-title">
+          <h3 id="soft-title">Вміння</h3>
+          <ul>
+            <li data-search>Аналітичне мислення</li>
+            <li data-search>Точний облік, увага до дрібниць</li>
+            <li data-search>Оцінка ризиків і ймовірностей</li>
+            <li data-search>Пояснюю результати простою мовою</li>
+            <li data-search>Англійська, рівень B1</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="project" aria-labelledby="project-title">
+      <h2 id="project-title">Проєкт з даних</h2>
+      <p data-search>Невеликий аналіз моєї активності за рік: велосипед, баскетбол і походи. Дані умовні, для демонстрації. Оберіть показник, і діаграма та підсумки перерахуються.</p>
+
+      <div class="chart-box">
+        <div class="chart-top">
+          <label for="metric">Показник</label>
+          <select id="metric" name="metric">
+            <option value="bike">Велосипед, км за місяць</option>
+            <option value="ball">Баскетбол, тренувань за місяць</option>
+            <option value="hike">Походи, км за місяць</option>
+          </select>
+        </div>
+
+        <div class="chart" id="chart" role="img" aria-label="Стовпчаста діаграма по місяцях"></div>
+
+        <dl class="stats" id="stats">
+          <div><dt>Разом</dt><dd id="stat-sum">0</dd></div>
+          <div><dt>Середнє за місяць</dt><dd id="stat-avg">0</dd></div>
+          <div><dt>Найкращий місяць</dt><dd id="stat-max">0</dd></div>
+          <div><dt>Найслабший місяць</dt><dd id="stat-min">0</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="hobbies" aria-labelledby="hobbies-title">
+      <h2 id="hobbies-title">Хобі</h2>
+      <ul class="hobbies">
+        <li data-search><strong>Баскетбол</strong> гра з друзями та університетські турніри</li>
+        <li data-search><strong>Музика</strong> слухаю різні жанри, шукаю нове</li>
+        <li data-search><strong>Походи на природу</strong> ліс, річка, ночівля в наметі</li>
+        <li data-search><strong>Велосипед</strong> влітку їжджу околицями Києва</li>
+      </ul>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Зворотний зв'язок</h2>
+      <p>Напишіть мені напряму або через форму, я відповім на вказану пошту.</p>
+
+      <address class="contacts">
+        <a href="mailto:dmytro.holdynkyi@knu.ua">dmytro.holdynkyi@knu.ua</a>
+        <a href="tel:+380738280370">073 828 03 70</a>
+        <a href="https://github.com/wayttyyyy" target="_blank" rel="noopener">github.com/wayttyyyy</a>
+      </address>
+
+      <form class="contact-form" id="contact-form" novalidate>
+        <div class="field">
+          <label for="name">Ім'я</label>
+          <input type="text" id="name" name="name" placeholder="Як до вас звертатися" required>
+        </div>
+
+        <div class="field">
+          <label for="email">Електронна пошта</label>
+          <input type="email" id="email" name="email" placeholder="name@example.com" required>
+        </div>
+
+        <div class="field">
+          <label for="message">Повідомлення</label>
+          <textarea id="message" name="message" rows="5" placeholder="Ваш текст" required></textarea>
+        </div>
+
+        <button type="submit" class="btn">Надіслати</button>
+        <p class="form-status" id="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year">2026</span> Дмитро Голдинський</p>
+    <p><a href="mailto:dmytro.holdynkyi@knu.ua">dmytro.holdynkyi@knu.ua</a></p>
+  </footer>
+
+</body>
+</html>
